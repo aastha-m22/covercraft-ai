@@ -1,4 +1,4 @@
-# ✍️ CoverCraft AI
+#  CoverCraft AI
 
 > **Three tailored cover letters. One job description. Zero writer's block.**
 
@@ -11,34 +11,27 @@ CoverCraft AI generates three distinct, high-quality cover letters simultaneousl
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Details |
 |---|---|
-| 🚀 **3 simultaneous streams** | All three letters generate in parallel via Groq |
-| 🏛️ **Formal** | Authoritative, structured, traditional professional tone |
-| 💬 **Conversational** | Warm, human, story-driven — feels genuinely written |
-| ⚡ **Bold & Creative** | Unexpected hooks, distinct voice, memorable |
-| 📊 **Word & character count** | Live stats per letter |
-| ⎘ **Copy to clipboard** | One click, works in all modern browsers |
-| ↓ **Download as TXT** | Instant plain-text file |
-| ↓ **Download as PDF** | Browser print-to-PDF with clean formatting |
-| ↺ **Regenerate** | Re-run any single style without losing the others |
-| 🔒 **Key stays local** | API key stored in localStorage, never hits your servers |
+|  **3 simultaneous streams** | All three letters generate in parallel via Groq |
+|  **Formal** | Authoritative, structured, traditional professional tone |
+|  **Conversational** | Warm, human, story-driven — feels genuinely written |
+|  **Bold & Creative** | Unexpected hooks, distinct voice, memorable |
+|  **Word & character count** | Live stats per letter |
+| **Copy to clipboard** | One click, works in all modern browsers |
+|  **Download as TXT** | Instant plain-text file |
+|  **Download as PDF** | Browser print-to-PDF with clean formatting |
+| **Regenerate** | Re-run any single style without losing the others |
+|  **Key stays local** | API key stored in localStorage, never hits your servers |
 
 ---
 
-## 📸 Screenshots
+## Screenshots
+![Home Screen](screenshots/home.png)
 
-> _Add screenshots here after deploying_
-
-```
-[Input Screen]      [Generating — all 3 streaming]      [Results — 3 cards]
-```
-
----
-
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - **Node.js 18+** — [download](https://nodejs.org)
@@ -63,7 +56,7 @@ Enter your Groq API key on first launch. It's stored in `localStorage` and never
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 covercraft-ai/
@@ -90,7 +83,7 @@ covercraft-ai/
 
 ---
 
-## 🌐 Deploy to Vercel (Recommended)
+##  Deploy to Vercel (Recommended)
 
 **Option A — Vercel CLI:**
 ```bash
@@ -109,7 +102,7 @@ No environment variables needed — the API key is entered by users at runtime.
 
 ---
 
-## 📦 Deploy to GitHub Pages
+##  Deploy to GitHub Pages
 
 ```bash
 # Install gh-pages
@@ -127,7 +120,7 @@ Then: GitHub repo → Settings → Pages → Source: `gh-pages` branch.
 
 ---
 
-## 📤 Push to GitHub
+##  Push to GitHub
 
 ```bash
 cd covercraft-ai
@@ -145,7 +138,7 @@ git push -u origin main
 
 ---
 
-## 🔐 Security Architecture
+##  Security Architecture
 
 ### Current: Browser-direct (what's implemented)
 ```
@@ -188,7 +181,7 @@ GROQ_API_KEY=gsk_your_key_here
 
 ---
 
-## 🔧 Tech Stack
+## Tech Stack
 
 | Technology | Version | Purpose |
 |---|---|---|
@@ -201,7 +194,7 @@ GROQ_API_KEY=gsk_your_key_here
 
 ---
 
-## 🗺️ Future Improvements
+## Future Improvements
 
 - [ ] Backend API proxy for secure key management
 - [ ] Rate limiting and usage tracking
@@ -214,10 +207,10 @@ GROQ_API_KEY=gsk_your_key_here
 
 ---
 
-## 📄 License
+##  License
 
 MIT — use it, fork it, ship it.
 
 ---
 
-_Built by [Aastha](https://github.com/YOUR_USERNAME) · Powered by [Groq](https://groq.com)_
+_Built by [Aastha](https://github.com/aastha-m22) · Powered by [Groq](https://groq.com)_
