@@ -9,6 +9,10 @@ CoverCraft AI generates three distinct, high-quality cover letters simultaneousl
 [![Groq](https://img.shields.io/badge/Groq-Llama_3.3_70B-F55036)](https://groq.com)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
+## Live Demo
+
+ https://covercraft-ai-lilac.vercel.app/
+
 ---
 
 ##  Features
