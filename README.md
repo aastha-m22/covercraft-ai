@@ -206,7 +206,6 @@ GROQ_API_KEY=gsk_your_key_here
 - [ ] Tone slider (adjust formality within each style)
 - [ ] Job description URL parser (auto-fetch from LinkedIn, etc.)
 - [ ] Multi-language support
-- [ ] A/B style comparison view
 - [ ] Chrome extension for one-click use on job boards
 
 ---
